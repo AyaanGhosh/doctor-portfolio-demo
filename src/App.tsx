@@ -7,10 +7,17 @@ import {
 import './App.css'
 
 const navItems = [
+  ['Impact', '#impact'],
   ['About', '#about'],
   ['Expertise', '#expertise'],
   ['Approach', '#approach'],
   ['Contact', '#contact'],
+]
+
+const impactStats = [
+  { value: '100+', label: 'Lives saved' },
+  { value: '500+', label: 'Successful operations' },
+  { value: '10+', label: 'Years of service' },
 ]
 
 const expertise = [
@@ -70,6 +77,20 @@ function App() {
         <div><span className="strip-icon"><HeartPulse /></span><span><strong>Patient-focused</strong><small>Care that starts with listening</small></span></div>
         <div><span className="strip-icon"><CalendarDays /></span><span><strong>Easy to connect</strong><small>Simple appointment enquiries</small></span></div>
       </div>
+
+      <section className="impact-section" id="impact">
+        <div className="impact-inner">
+          <div className="section-kicker">A RECORD OF CARE · SAMPLE STATISTICS</div>
+          <div className="impact-heading">
+            <h2>Experience that makes<br /><em>a meaningful difference.</em></h2>
+            <p>These example highlights show how a doctor's experience and work can be presented clearly.</p>
+          </div>
+          <div className="impact-grid">
+            {impactStats.map((stat) => <div className="impact-stat" key={stat.label}><strong>{stat.value}</strong><span>{stat.label}</span></div>)}
+          </div>
+          <p className="impact-disclaimer">DEMO FIGURES ONLY — 100+ lives saved, 500+ successful operations and 10+ years of service are illustrative placeholders, not verified claims. Replace each figure with accurate information confirmed by the doctor before publishing.</p>
+        </div>
+      </section>
 
       <section className="section about-section" id="about">
         <div className="section-kicker">01 — ABOUT THE DOCTOR</div>
