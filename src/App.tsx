@@ -1,7 +1,6 @@
 import { useState } from 'react'
-import { motion } from 'framer-motion'
 import {
-  ArrowDown, ArrowRight, ArrowUpRight, Award, CalendarDays, Check,
+  ArrowDown, ArrowUpRight, Award, CalendarDays, Check,
   ChevronDown, Clock3, HeartPulse, MapPin, Menu, Moon, Phone,
   ShieldCheck, Sparkles, Sun, Stethoscope, X
 } from 'lucide-react'
