@@ -28,7 +28,7 @@ const expertise = [
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
-  const [dark, setDark] = useState(false)
+  const [dark, setDark] = useState(true)
   const [faqOpen, setFaqOpen] = useState(0)
 
   return (
@@ -61,6 +61,16 @@ function App() {
           <div className="hero-note"><span className="note-icon"><Check size={15} /></span><span>Patient-first care, with time to listen.</span></div>
         </div>
         <div className="hero-visual">
+          <div className="holo-stage" aria-hidden="true">
+            <div className="holo-grid-plane" />
+            <div className="holo-ring holo-ring-a" />
+            <div className="holo-ring holo-ring-b" />
+            <div className="holo-ring holo-ring-c" />
+            <div className="holo-core"><span>+</span><small>MED / AI</small></div>
+            <span className="holo-node node-a" /><span className="holo-node node-b" /><span className="holo-node node-c" />
+          </div>
+          <div className="holo-label holo-label-top"><span className="live-dot" /> BIO-SYNC <b>ACTIVE</b></div>
+          <div className="holo-label holo-label-bottom">CLINICAL PRECISION <span>/// 2026</span></div>
           <div className="portrait-frame">
             <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1000&q=85" alt="Portrait of a medical professional, used as a sample demo image" />
             <div className="portrait-shade" />
