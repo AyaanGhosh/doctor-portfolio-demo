@@ -328,3 +328,43 @@
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
 }
+
+
+/* Light-mode contrast fix: expertise section */
+.site:not(.dark) .expertise-section{
+  background:linear-gradient(120deg,#e8f5fa 0%,#eaf0fb 52%,#f3edff 100%);
+  border-block:1px solid rgba(35,105,145,.18);
+}
+.site:not(.dark) .expertise-section::before{
+  background:
+    radial-gradient(circle at 82% 12%,rgba(42,185,205,.12),transparent 32%),
+    linear-gradient(90deg,transparent 49.8%,rgba(55,116,164,.06) 50%,transparent 50.2%);
+}
+.site:not(.dark) .expertise-section .section-kicker{color:#087f91}
+.site:not(.dark) .expertise-section .expertise-heading h2{color:#142d46}
+.site:not(.dark) .expertise-section .expertise-heading h2 em{
+  background:linear-gradient(100deg,#087f91 5%,#3766c7 58%,#7753b9 100%);
+  background-clip:text;-webkit-background-clip:text;
+  filter:none;
+}
+.site:not(.dark) .expertise-section .expertise-heading p{color:#526a80}
+.site:not(.dark) .expertise-section .service-card{
+  background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(239,248,252,.94));
+  border:1px solid rgba(48,133,166,.22);
+  box-shadow:0 15px 34px rgba(31,83,119,.10),inset 0 1px rgba(255,255,255,.95);
+}
+.site:not(.dark) .expertise-section .service-card::before{
+  background:linear-gradient(125deg,rgba(52,193,204,.09),transparent 43%,rgba(132,108,224,.07));
+}
+.site:not(.dark) .expertise-section .service-card::after{
+  border-color:rgba(27,139,164,.16);
+  box-shadow:0 0 0 16px rgba(27,139,164,.025),0 0 0 32px rgba(27,139,164,.018);
+}
+.site:not(.dark) .expertise-section .service-top{color:#087f91}
+.site:not(.dark) .expertise-section .service-card h3{color:#142d46}
+.site:not(.dark) .expertise-section .service-card p{color:#526a80}
+.site:not(.dark) .expertise-section .service-card>a{color:#087f91}
+.site:not(.dark) .expertise-section .service-card:hover{
+  border-color:rgba(8,127,145,.48);
+  box-shadow:0 25px 45px rgba(31,83,119,.15),0 0 24px rgba(36,174,194,.09);
+}
